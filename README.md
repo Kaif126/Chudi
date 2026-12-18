@@ -1,5 +1,3 @@
-# Chudi_Bazar
-
 # Chudi – Multi-Vendor Bangle Marketplace
 
 **Chudi** is an ongoing e-commerce project focused on creating a platform where multiple sellers can register their shops, list bangle products, manage inventory, and handle customer orders through a single marketplace.
